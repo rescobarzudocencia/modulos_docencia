@@ -284,9 +284,9 @@ let a = "12";       // es string
 let b = "23.01";    // es string
 let c = 50;         // es number
 console.log ( c + c );  // 100
-console.log ( c + a );             // 5012
+console.log ( c + a );  // 5012
 console.log ( c + parseInt(a) );   // 62 
-console.log ( a + b );             // 1223.01
+console.log ( a + b );  // 1223.01
 console.log ( c + parseFloat(b) ); // 73.01 
 console.log (c.toString());  // "50", es string
 ```
@@ -499,7 +499,7 @@ https://www.luisllamas.es/javascript-metodos-funcionales-en-arrays/
 
 + Operador de asignación: =
 + Operadores aritméticos: + , - , * ,** (exponencia), / , % (modulo), ++ (incremento), -- (decremento)
-+ Suma de números y cadenas de caracteres: + 
++ Suma de números y cadenas de caracteres: 
 ```js
 let x= 5 + 5;//10
 let y= "5" + 5;//”55”
@@ -508,7 +508,7 @@ let z = "Hello" + 5;//”Hello5”
 + Operadores de asignación y aritméticos: podemos combinar los operadores aritméticos con el de asignación: +=,-=,*=,/=,%=,**= , += → x+=y --- x=x+y
 + Operadores de comparación: == , === (igual valor e igual tipo), !=,!==, >,<,>=,<=
 + Operadores lógicos: && (and), || (or), ! (not)
-+ Operador spread: … utilizado para descomponer un array o una cadena de caracteres en elementos individuales.
++ Operador spread: `…` utilizado para descomponer un array o una cadena de caracteres en elementos individuales.
 
 Ejemplo de uso del operador spread:
 ```js
@@ -516,7 +516,7 @@ let arr1 = [1, 2, 3];
 let arr2 = [...arr1, 4, 5]; 
 console.log(arr2);// arr2 es [1, 2, 3, 4, 5]
 ```
-Si el uso del operador spread
+Sin el uso del operador spread
 ```js
 let arr1 = [1, 2, 3];
 let arr2 = [arr1, 4, 5]; 
