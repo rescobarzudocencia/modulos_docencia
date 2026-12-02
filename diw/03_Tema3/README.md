@@ -332,7 +332,7 @@ Por otro lado, también podemos emplear la propiedad `mask-image` para el mismo 
 
 Permite aplicar ciertos filtros a la imagen. Por ejemplo, para aplicar un desenfoque hacemos **`filter: blur(5px);`**, o para aplicar una sombra al contorno (especialmente atractivo con imágenes PNG con fondo transparente) hacemos **`filter: drop-shadow(2px 2px 10px gray);`**
 
-[Generador de filtros.](cssportal.com/css-image-filter-generator/)
+[Generador de filtros.](https://www.cssportal.com/css-image-filter-generator/)
 
 En el siguiente enlace tienes más información:
 
